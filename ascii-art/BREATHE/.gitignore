@@ -1,0 +1,5 @@
+__pycache__/
+record.py
+*.mp4
+!reel.mp4
+breathe_*.png
